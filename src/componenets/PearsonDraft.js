@@ -325,7 +325,6 @@ useEffect(() => {
     
 //    SetEmployeeExist(response.data)
 //     console.log("employee exist",response.data)
-   
 //   })
 //   .catch((err)=>{
 //     console.log("error in employee check status",err?.response?.data)
