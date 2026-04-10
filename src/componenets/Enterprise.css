@@ -1,0 +1,231 @@
+#saveEnterprise{
+    background-color: rgba(7, 8, 8, 0.849);
+width: 170px;
+color: white;
+height: 45px;
+border: 1px solid white;
+font-size: 19px;
+margin-left: 30px;
+/* margin-right: 50px; */
+margin-top: 70px;
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+#saveEnterprise:hover{
+        background-color:white;
+      
+    background-color: white;
+    border: 2px solid black;
+    color: black;
+    transition: .8s;
+}
+
+
+#reviewEnterprise{
+      background-color:white;
+width: 170px;
+color: rgb(14, 1, 1);
+height: 45px;
+border: 1px solid rgb(15, 13, 13);
+font-size: 19px;
+margin-left: 30px;
+/* margin-right: 50px; */
+margin-top: 70px;
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+#reviewEnterprise:hover{
+        background-color:black;
+    /* border: 2px solid black; */
+    color: rgb(255, 253, 253);
+    transition: .8s;
+}
+
+
+
+.Epanel{
+    position: relative;
+     /* transform: translateX(-50%); */
+    margin: auto;
+    border-radius: 10px;
+    left: 120px;
+    width: 100%;        
+    /* background-color: rgba(235, 240, 235, 0.212);      */
+    max-width: 700px;
+    /* border: 2px solid rgb(252, 249, 249); */
+    height: 40px;
+    width: 100vh;
+    /* margin-left: 70px; */
+    margin-top: 80px;
+    padding: 10px;
+    /* margin-left: -450px; */
+}
+
+
+
+
+
+.enterpriseFrom{
+/* border: 2px solid black !important; */
+padding: 10px;
+padding-top: 40px;
+padding-bottom: 40px;
+margin:  auto;
+/* font-weight: bold; */
+text-align: center;
+width: 500px;
+height: auto;
+margin-top: 60px;
+background-color: white;
+margin-left: 00px;
+
+box-shadow: 1px 0px 3px 0px  rgba(57, 57, 59, 0.925);
+
+/* background-color: rgba(220, 236, 236, 0.438); */
+/* border-radius: 15px; */
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+
+.name-enterprise{
+    display: block ;
+     width: 150px;
+    /* margin: auto; */
+    text-align: left;
+    margin-left: 60px;
+    margin-right: 30px;
+    margin-top: 22px;
+}
+.input-enterprise{
+    height: 29px;
+    width: 330px;
+    margin-top: 20px;
+    background-color: transparent;
+    margin-left: -24px;
+     border: none;          /* Remove all borders */
+    border-bottom: 2px solid #12dfb3; /* Add only bottom border, change color as needed */
+    outline: none;         /* Remove focus outline if needed */
+    padding: 2px 0;   
+    padding-left: 10px;
+}
+
+/* #enterprisesId{
+  width: 230px;
+height: 30px;
+color:  rgb(48, 158, 173);
+left: 0px;
+border: 2px solid rgb(48, 158, 173);
+font-size: 16px;
+} */
+
+
+#enterprisesId, #addresIdOfEnterprise{
+    position: relative;
+background-color: transparent;
+background-color: rgb(253, 255, 253);
+width: 230px;
+height: 30px;
+color:  rgb(48, 158, 173);
+left: -28px;
+border: 2px solid rgb(48, 158, 173);
+font-size: 16px;
+
+border-radius: 2px;
+margin-right: 30px;
+
+}
+
+
+
+#saveE{
+    /* background-color: rgba(7, 8, 8, 0.849); */
+width: 133px !important;
+
+height: 34px;
+/* border: 1px solid rgb(207, 27, 27) !important; */
+font-size: 17px;
+margin-left: 0px !important;
+/* margin-right: 50px; */
+margin-top: 55px !important;
+background-color: rgb(236, 214, 13) !important;
+border: none;
+
+
+
+
+    color: rgb(12, 1, 1) !important;
+
+    cursor: pointer; /* optional for button hover */
+
+     font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+
+    
+}
+
+
+
+#reviewBu{
+  
+width: 133px;
+border: none;
+/* color: rgb(14, 1, 1); */
+height: 35px;
+/* border: 1px solid rgb(15, 13, 13); */
+font-size: 17px;
+margin-left: 13px;
+/* margin-right: 50px; */
+margin-top: 20px !important;
+
+background-color: red !important;
+/* Double-color text */
+   
+
+   
+   
+    color: rgb(255, 255, 255) !important;
+
+    cursor: pointer; /* optional for button hover */
+
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+
+.error-borders-e{
+    border: 1px solid red !important;
+    height: 50px;
+    border-radius: 10px;
+}
+.error-texts-e{
+    position: relative;
+    text-align: left;
+    margin-left: 63px;
+    margin-top: 10px;
+    margin-bottom: -2px;
+    color:red
+
+}

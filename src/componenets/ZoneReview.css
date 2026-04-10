@@ -1,0 +1,96 @@
+.enterprise-name-review{
+    display: block;
+     margin: 20px auto; /* <-- centers horizontally */
+    font-weight: 700;
+    font-size: 22px;
+
+    /* Double-color text */
+  background: linear-gradient(to Right, rgb(44, 72, 233) , rgb(19, 214, 156) );
+  -webkit-background-clip: text;  /* for Chrome/Safari */
+  -webkit-text-fill-color: transparent;
+  background-clip: text;          /* for Firefox */
+  color: transparent;
+
+    width: 350px;
+    font-weight: bold;
+    background-color: none;
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+.bussiness-drop{
+    width: 400px;
+    height: 40px;
+    
+    margin: -10px auto 0 auto; /* <-- centers it */
+    display: block;    
+}
+.region-drop{
+    width: 400px !important;
+     margin-top: 20px !important;
+    height: 40px;
+    margin: 60px auto 0 auto; /* <-- centers it */
+    display: block;  
+}
+.country-drop{
+     width: 400px !important;
+   margin-top: 19px !important;
+    height: 40px;
+    margin: 40px auto 0 auto; /* <-- centers it */
+    display: block;  
+}
+.zone-drop{
+         width: 400px !important;
+   margin-top: 19px !important;
+    height: 40px;
+    border: none;
+    margin: 40px auto 0 auto; /* <-- centers it */
+    display: block;  
+}
+.reviewDiv {
+  animation: fadeSlide 0.6s ease forwards;
+}
+.zoneReviewForm{
+   
+      width: 450px;
+  height: 420px !important;
+ margin-top: 50px !important;
+  padding: 10px;
+  padding-top: 40px;
+
+  display: block;
+  margin: 20px auto; /* <-- centers horizontally */
+
+  background-color: white;
+  text-align: center;
+
+  box-shadow: 1px 0px 3px 0px rgba(57, 57, 59, 0.925);
+}
+
+.zoneReviewForm{
+    animation: fadeSlide .6s ease forwards;
+}
+
+@keyframes fadeSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(-25px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#updateZone{
+    width: 200px;
+    height: 40px;
+    margin-top: 20px;
+    background-color: rgb(12, 77, 107);
+    color: white;
+    font-size: 18px;
+    border: none;
+}

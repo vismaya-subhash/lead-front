@@ -1,0 +1,60 @@
+
+.bussiness-drops-region{
+    width: 400px;
+    height: 40px;
+    border: none;
+    margin: 10px auto 0 auto;    
+    display: block;    
+}
+    
+.region-drop{
+    width: 400px !important;
+    border: none;
+    height: 40px;
+    margin: 40px auto 0 auto; 
+    display: block;  
+}
+.reviewDiv {
+  animation: fadeSlide 0.6s ease forwards;
+}
+.regionFormReview{
+   
+  width: 450px;
+  height: 520px !important;
+  margin-top: 50px !important;
+  padding: 10px;
+  padding-top: 40px;
+
+  display: block;
+  margin: 20px auto; /* <-- centers horizontally */
+
+  background-color: white;
+  text-align: center;
+
+  box-shadow: 1px 0px 3px 0px rgba(57, 57, 59, 0.925);
+}
+
+.regionFormReview{
+    animation: fadeSlide .6s ease forwards;
+}
+
+@keyframes fadeSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(-25px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#updateRegion{
+    width: 200px;
+    height: 40px;
+    margin-top: 60px;
+    background-color: rgb(12, 77, 107);
+    color: white;
+    font-size: 18px;
+    border: none;
+}

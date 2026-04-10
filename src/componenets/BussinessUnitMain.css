@@ -1,0 +1,283 @@
+.container{
+    display: flex;
+    height: 100vh;
+    margin: auto;
+}
+
+.enterprise-name{
+    /* margin-left: 550px; */
+    /* border: 2px solid; */
+    font-weight: 700;
+    font-size: 22px;
+   
+    /* Double-color text */
+  background: linear-gradient(to Right, rgb(44, 72, 233) , rgb(19, 214, 156) );
+  -webkit-background-clip: text;  /* for Chrome/Safari */
+  -webkit-text-fill-color: transparent;
+  background-clip: text;          /* for Firefox */
+  color: transparent;
+
+    width: 350px;
+    font-weight: bold;
+    background-color: none;
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+
+
+}
+ .bussinessForm{
+    /* display: flex;
+    flex-direction: row; */
+    
+    /* gap: 60px; */
+    /* margin: auto; */
+    /* margin-left: 200px; */
+     margin-top: 0px;
+}  
+
+.bussinessFrom{
+/* border: 2px solid black !important; */
+padding: 30px;
+margin:  auto;
+/* font-weight: bold; */
+text-align: center;
+width: 500px !important;
+height: auto;
+margin-top: 30px !important;
+margin-left: 90px;
+
+box-shadow: 1px 0px 3px 0px  rgba(57, 57, 59, 0.925);
+/* background-color: rgba(220, 236, 236, 0.438); */
+/* border-radius: 15px; */
+   
+
+}
+
+
+
+
+
+.addressForm{
+border: 2px solid black !important;
+/* padding: 10px; */
+text-align: center;
+width: 450px;
+height: 500px;
+gap: 20px;
+background-color: rgba(220, 236, 236, 0.438);
+border-radius: 15px;
+   
+padding: 10px;
+padding-top: 40px;
+margin:  auto;
+/* font-weight: bold; */
+text-align: center;
+width: 500px;
+height: 490px;
+margin-top: 20px;
+background-color: white;
+margin-left: 00px;
+
+box-shadow: 1px 0px 3px 0px  rgba(57, 57, 59, 0.925);
+
+/* background-color: rgba(220, 236, 236, 0.438); */
+border-radius: 15px;
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+
+
+
+}
+
+.names-bussiness{
+    display: inline-block ;
+     width: 150px;
+    margin: auto;
+    text-align: left;
+    margin-left: 0px !important;
+    margin-right: 30px;
+    margin-top: 10px;
+}
+
+
+
+
+.display-main{
+    /* border: 2px solid red; */
+    width: 1300px;
+    /* position: relative; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    /* margin-left: 600px !important; */
+
+   
+}
+
+
+.panel{
+    position: relative;
+     /* transform: translateX(-50%); */
+    margin: auto;
+    border-radius: 10px;
+    left: 120px;
+    width: 100%;        
+    /* background-color: rgba(235, 240, 235, 0.212);      */
+    max-width: 700px;
+    /* border: 2px solid rgb(252, 249, 249); */
+    height: 40px;
+    width: 100vh;
+    /* margin-left: 70px; */
+    margin-top: 20px;
+    padding: 10px;
+    /* margin-left: -450px; */
+}
+
+
+
+
+#bussinesId, #addresIdOfBussiness{
+    position: relative;
+background-color: transparent;
+background-color: rgb(253, 255, 253);
+width: 230px;
+height: 30px;
+color:  rgb(48, 158, 173);
+left: 14px;
+border: 2px solid rgb(48, 158, 173);
+font-size: 16px;
+
+border-radius: 2px;
+margin-right: 20px;
+
+}
+
+/* #bussinesId:hover, #addresId:hover{
+    color: rgb(255, 255, 255);
+    background-color: rgba(235, 122, 88, 0.171);
+    transition: .5s;
+} */
+
+#addresIdOfBussiness{
+    margin-left: 10px;
+}
+
+#save{
+    /* background-color: rgba(7, 8, 8, 0.849); */
+width: 133px !important;
+
+height: 34px;
+/* border: 1px solid rgb(207, 27, 27) !important; */
+font-size: 17px;
+margin-left: 0px !important;
+/* margin-right: 50px; */
+margin-top: 35px !important;
+background-color: rgb(236, 214, 13) !important;
+border: none;
+
+    color: rgb(12, 1, 1) !important;
+
+    cursor: pointer; /* optional for button hover */
+
+     font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+
+    
+}
+
+
+/* #save:hover{
+    background-color: white;
+     transform: scale(1.1);
+    transition: .8s;
+} */
+
+#review{
+  
+width: 133px;
+border: none;
+/* color: rgb(14, 1, 1); */
+height: 35px;
+/* border: 1px solid rgb(15, 13, 13); */
+font-size: 17px;
+margin-left: 13px;
+/* margin-right: 50px; */
+margin-top: 30px !important;
+
+background-color: red !important;
+/* Double-color text */
+   
+
+   
+   
+    color: rgb(255, 255, 255) !important;
+
+    cursor: pointer; /* optional for button hover */
+
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+#review:hover{
+        /* background-color:black; */
+    /* border: 2px solid black; */
+    /* color: rgb(255, 253, 253); */
+    /* transition: .8s; */
+}
+
+body{
+    background-color: rgb(252, 251, 249);
+}
+
+.input-bussiness{
+  
+    height: 40px !important;
+    width: 330px;
+    margin-top: 5px !important;
+    background-color: transparent;
+    margin-left: -24px;
+     border: none;          /* Remove all borders */
+    border-bottom: 2px solid #12dfb3; /* Add only bottom border, change color as needed */
+    outline: none;         /* Remove focus outline if needed */
+    padding: 2px 0;   
+
+    /* margin-top: 20px !important; */
+    width: 300px; /* <--- Set a consistent width for all inputs/selects */
+    padding: 10px;
+    /* border: 1px solid #ccc; */
+    border-radius: 4px;
+    box-sizing: border-box; /* Include padding/border in width */
+    font-size: 1em;
+    vertical-align: middle;
+}
+.error-borders{
+    border: 1px solid red !important;
+    height: 25px;
+}
+.error-texts{
+    position: relative;
+    text-align: left;
+    margin-left: 70px;
+    margin-top: 20px;
+    margin-bottom: -2px;
+    color:red
+
+}

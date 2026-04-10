@@ -1,0 +1,112 @@
+.reviewDivEnterprise{
+    display: flex;
+    flex-direction: row;
+    margin-top: 50px;
+    margin-left: 200px;
+    /* gap: -30px; */
+}
+
+
+.enterpriseForm-review{
+    /* border: 2px solid black !important; */
+padding: 10px;
+padding-top: 40px;
+margin:  auto;
+/* font-weight: bold; */
+text-align: center;
+width: 450px;
+height: 820px !important;
+margin-top: 20px;
+background-color: white;
+/* margin-left: 200px; */
+
+box-shadow: 1px 0px 3px 0px  rgba(57, 57, 59, 0.925);
+
+}
+
+.addressFormReviewEnterprise{
+    padding: 20px;
+padding-top: 40px;
+margin:  auto;
+/* font-weight: bold; */
+text-align: center;
+width: 450px;
+height: 820px !important;
+margin-top: 20px;
+
+background-color: white;
+margin-left: 00px;
+
+box-shadow: 1px 0px 3px 0px  rgba(57, 57, 59, 0.925);
+
+display: flex;          /* NEW */
+    flex-direction: column; /* NEW */
+    gap: 0px;    
+}
+
+.name-enterprise-review{
+    display: inline-block ;
+     width: 170px;
+    margin: auto;
+    text-align: left;
+    margin-left: -20px !important;
+    margin-right: 130px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+
+.input-enterprise-review{
+  
+   height: 40px !important;
+    width: 330px;
+    margin-top: 5px !important;
+    background-color: transparent;
+    margin-left: -24px;
+     border: none;          /* Remove all borders */
+    border-bottom: 2px solid #12dfb3 !important; /* Add only bottom border, change color as needed */
+    outline: none;         /* Remove focus outline if needed */
+    padding: 2px 0;   
+
+    /* margin-top: 20px !important; */
+    width: 300px; /* <--- Set a consistent width for all inputs/selects */
+    padding: 10px;
+    /* border: 1px solid #ccc; */
+    border-radius: 4px;
+    box-sizing: border-box; /* Include padding/border in width */
+    font-size: 1em;
+    vertical-align: middle;
+}
+
+.input-address{
+    height: 29px;
+    width: 330px;
+    /* margin-top: 10px; */
+    background-color: transparent;
+    margin-left: 24px;
+     border: none;          /* Remove all borders */
+    border-bottom: 2px solid #12dfb3; /* Add only bottom border, change color as needed */
+    outline: none;         /* Remove focus outline if needed */
+    padding: 2px 0;  
+}
+
+.names-bussiness{
+    display: block ;
+     width: 150px;
+    /* margin: auto; */
+    text-align: left;
+    font-weight: bold;
+    margin-left: 20px !important;
+    margin-right: 30px;
+    margin-top: 22px;
+}
+
+#updateEnterprise{
+    width: 200px;
+    height: 40px;
+    margin-top: 60px;
+    background-color: rgb(12, 77, 107);
+    color: white;
+    font-size: 18px;
+    border: none;
+}

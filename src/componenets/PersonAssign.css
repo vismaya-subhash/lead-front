@@ -1,0 +1,121 @@
+.employee-name{
+    width: 280px !important;
+    height: 40px;
+    margin-top: 20px;
+    margin-left: 300px;
+    background-color: rgb(255, 255, 255);
+    border: 2px solid black;
+     border-radius: 5px;
+}
+
+.available-bussinessunits{
+    display: block;
+    background-color: #6393903a;
+    height: 50px;
+    padding-top: 10px;
+    font-weight: bold;
+    border-top: 3px solid rgb(128, 0, 0);
+    border-radius: 10px 10px 2px 0px ;
+}
+.assignDiv{
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: row;
+    /* margin-top: 10px; */
+    height: 70px;
+    margin-left: 290px;
+}
+
+.bussi{
+    height: 40px;
+    margin-left: 0px;
+     margin-top: 88px;
+     width: 220px;
+}
+.arrow-btn {
+  /* width: 120px; */
+  background-color: transparent;
+  border: none;
+  font-size: 30px;
+  /* font-weight: bolder; */
+  padding-top: -25px;
+  /* color: red; */
+  height: 40px;
+  /* border-radius: 50%; */
+  /* border: none; */
+  /* cursor: pointer; */
+   margin-left: 50px;
+   
+   margin-top: 190px;
+   /* background-color: none !important; */
+  /* background: #007bff; */
+}
+
+.arrow-btn:hover{
+    background-color:transparent;
+}
+.bussAssign{
+     height: 35px;
+     margin-left: 0px;
+     margin-top: 90px;
+     width: 220px;
+}
+
+.bussinessDiv{
+    border: 2px solid rgba(20, 19, 19, 0.137);
+    
+margin-top: 50px;
+    height: 300px;
+    align-items: center;
+    width: 270px;
+    text-align: center;
+    margin-left: 10px;
+    border-radius: 15px;
+    /* padding-top:20px ; */
+    top: 100px;
+}
+.inpDiv{
+    border: 2px solid rgba(20, 19, 19, 0.137);
+    border-radius: 15px;
+    margin-top: 50px;
+    height: 300px;
+    align-items: center;
+    width: 270px;
+    text-align: center;
+    margin-left: 40px;
+    /* padding-top:20px ; */
+    top: 100px;
+}
+
+.assigned-bussinessunit{
+    display: block;
+    background-color: #6393903a;
+    height: 50px;
+    padding-top: 10px;
+    font-weight: bold;
+    border-top: 3px solid green;
+    border-radius: 10px 10px 2px 0px ;
+}
+
+
+.msg-box {
+  padding: 10px 14px;
+  margin-top: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: transparent;
+}
+
+.msg-box.error {
+  /* background-color: #ffe6e6; */
+  color: #b30000;
+  width: 400px;
+  margin-left: 285px;
+  /* border: 1px solid #ff9999; */
+}
+
+.msg-box.success {
+  background-color: #e6ffec;
+  color: #006b2e;
+  border: 1px solid #8ad4a0;
+}

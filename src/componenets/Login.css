@@ -1,0 +1,133 @@
+.login-form{
+
+/* border: 2px solid rgb(206, 204, 204) !important; */
+margin: auto;
+margin-top: 100px;
+width: 470px;
+
+/* box-shadow: 0 0 4px 2px rgba(114, 114, 114, 0.432); */
+padding: 20px;
+height: auto;
+margin-top: 140px!;
+border-radius: 15px;
+background-color: #cfcbcb13 !important;
+/* border-radius: 25px; */
+}
+
+.form-input{
+    margin: auto;
+    margin-left: 30px;
+    padding: 3px;
+    border-color: transparent;
+    margin-top: 40px;
+/* border: 2px solid rgb(170, 168, 23) !important; */
+    text-align: left;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid #bfbcbc52 !important;
+    padding-right: 40px;
+  
+    width: 350px;
+    font-size: 13px;
+    border-radius: 5px;
+    height: 40px;
+   font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+    /* margin: auto ; */
+    /* display: inline; */
+}
+
+#passwordShown{
+  position: relative;
+      right: 110px;         /* adjust based on your form width */
+     top: -35px; 
+     left: 320px;
+      border: none;
+      background: none;
+      cursor: pointer;
+      font-size: 16px;
+}
+
+#login-id{
+    color: white;
+   background-color: #1f68b6ed;
+    margin-left: 30px;
+    margin-top: 40px;
+    height: 40px;
+    font-size: 16px;
+    font-weight: bold;
+    border-color: transparent;
+    /* border-radius: 20px; */
+    width: 350px !important;
+    margin-bottom: 30px;
+    /* height: 70px; */
+}
+.login-label{
+  position: absolute;
+  color: rgb(6, 6, 8);
+  margin-top: 13px;
+  font-size: 16px;
+  margin-left: 30px;
+
+   font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.loginDiv{
+  /* background-color: aqua;
+  min-height: 100vh;
+  background-color: rgb(213, 218, 218); */
+  /* display: flex;
+  justify-content: center;
+  align-items: center; */
+}
+
+.captchaImg{
+  margin-left: 30px;
+  width: 200px;
+  height: 50px;
+  margin-top: 10px;
+}
+
+.forgotPassword{
+  position: relative;
+  margin-left: 230px;
+  margin-top: 10px;
+  color: blue;
+}
+
+#refreshButton{
+  margin-left: 20px !important;
+  background-color: transparent;
+  padding: 4px;
+  text-align: center;
+  width: 40px;
+  justify-content: center;
+  border: 1px solid grey;
+}
+
+.loginLabel{
+  text-align: center;
+  
+  margin: 17px auto;
+  font-size: 30px;
+  padding-bottom: 8px;
+  
+   font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.login-description-label{
+  text-align: center;
+  
+  /* margin: 5px auto; */
+  font-size: 15px;
+  /* padding-bottom: 10px; */
+  
+   font-family: "Poppins", sans-serif;
+  font-weight: 00;
+  font-style: normal;
+}

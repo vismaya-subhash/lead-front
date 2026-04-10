@@ -1,0 +1,87 @@
+
+.zoneForm{
+    /* border: 1px solid black; */
+    position: relative;
+    /* margin-left: 400px; */
+    margin:0px auto;
+    text-align: center;
+    height: 580px;
+     box-shadow: 1px 0px 3px 0px  rgba(57, 57, 59, 0.925);
+    background-color: white;
+    padding-top: 30px;
+    left: 60px;
+    margin-top: 50px;
+    width: 450px;
+}
+
+
+.zone{
+    position: relative;
+    /* border: 2px solid red; */
+    width: 400px;
+    text-align: center;
+    margin: auto;
+    top: 40px;
+    left: 40px;
+    font-size: 38px;
+
+
+     background: linear-gradient(to Right, rgb(232, 98, 2) ,rgb(216, 181, 177)) ;
+  -webkit-background-clip: text;  /* for Chrome/Safari */
+  -webkit-text-fill-color: transparent;
+  background-clip: text;          /* for Firefox */
+  color: transparent;
+
+    width: 350px;
+    font-weight: bold;
+    background-color: none;
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+
+} 
+
+.enterprise{
+    font-size: 22px;
+    font-weight: 400;
+}
+
+
+.lable-name {
+    display: inline-block;
+    width: 270px; /* <--- Set a consistent width for all labels */
+    text-align: left; /* <--- Right align label text */
+    margin-right: 15px; /* Space between label and input */
+    font-weight: 600;
+    color: #444;
+    /* Vertically align to the middle of the input/select */
+    vertical-align: middle; 
+    font-size: 16px;
+}
+
+/* * This class styles the input/select fields
+*/
+.value-name {
+    width: 300px; /* <--- Set a consistent width for all inputs/selects */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Include padding/border in width */
+    font-size: 1em;
+    vertical-align: middle;
+}
+
+#saveZone{
+background-color: rgba(11, 82, 58, 0.849);
+width: 130px;
+color: white;
+height: 40px;
+border: 1px solid white;
+font-size: 17px;
+margin-left: 40px;
+margin-right: 50px;
+margin-top: 30px;
+}

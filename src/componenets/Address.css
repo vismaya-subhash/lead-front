@@ -1,0 +1,138 @@
+.addressForm{
+    position: relative;
+    margin-top: 50px;
+    left: 50px;
+    margin: 50px auto;
+    border-color: transparent !important;
+    padding: 20px;
+    height: auto;
+
+    /* text-align: center; */
+    /* top: 40%; */
+    /* left: 50%; */
+
+}
+.paneladdress{
+    position: relative;
+     /* transform: translateX(-50%); */
+    margin: auto;
+    border-radius: 30px;
+    left: 50px;
+    width: 80%;        
+    background-color: rgba(244, 255, 244, 0.212) !important;   
+    border-color: transparent !important;  
+    max-width: 1200px;
+    /* border: 2px solid rgba(138, 133, 133, 0.041) !important; */
+    height: 40px;
+    width: 100vh;
+    /* margin-left: 70px; */
+    margin-top: 20px;
+    
+    padding: 18px !important;
+}
+
+
+.input-address-buss{
+    height: 49px;
+    width: 330px;
+    /* margin-top: 10px; */
+    background-color: transparent;
+    margin-left: 10px;
+     border: none;          /* Remove all borders */
+    border-bottom: 2px solid #12dfb3; /* Add only bottom border, change color as needed */
+    outline: none;         /* Remove focus outline if needed */
+    padding: 2px 0;  
+}
+
+.names-address-buss{
+    display: block ;
+     width: 150px;
+    /* margin: auto; */
+    text-align: left;
+    margin-left: 70px !important;
+    margin-right: 30px;
+    margin-top: 22px;
+    font-weight: bold;
+}
+#bussId1{
+        width: 200px;
+        position: absolute;
+    /* position: fixed;        */
+              
+    left: 100px;            
+    z-index: 1000; 
+    border: none;
+    height: 40px;
+    font-weight: bold;
+    background-color: yellow;
+}
+#addressIdBuss{
+       /* position: fixed;  */
+    width: 200px;
+       margin-left: 300px;
+          height: 40px;
+    font-weight: bold;
+    background-color: yellow;
+    border: none;
+}
+
+
+
+/* 
+#bussinessId1, #addressId1{
+background-color: rgb(253, 255, 253);
+width: 130px;
+height: 40px;
+border: 1px solid rgb(235, 62, 19);
+font-size: 15px;
+margin-top: -7px;
+margin-left: 170px;
+border-radius: 20px;
+margin-right: 50px;
+}
+
+#bussinessId:hover, #addressId1:hover{
+    color: rgb(255, 255, 255);
+    background-color: rgb(248, 88, 25);
+    transition: .5s;
+}
+
+#addressId1{
+    margin-left: 10px;
+}
+.names-address{
+        display: inline-block ;
+     width: 150px;
+    margin: auto;
+    height: 30px;
+    text-align: left;
+    margin-left: 10px;
+    margin-right: 30px;
+    margin-top: 10px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+
+     font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.input-address{
+     height: 25px;
+    width: 220px;
+}
+#bussinessId1{
+    position: absolute;
+  margin-left: 60px;
+width: 200px;
+height: 40px;
+border-radius: 2px;
+}
+
+#bussinessId1:hover{
+    color: white;
+    background-color: rgba(255, 115, 0, 0.849);
+} */

@@ -1,0 +1,495 @@
+.lead-page{
+  min-height: 110vh;
+  height: auto;
+  background: linear-gradient(135deg, #faf8ee6a, #F7FAFF);
+  padding: 40px 0;
+}
+
+#editLead{
+  position: relative;
+  background-color: rgba(191, 143, 76, 0.73);
+  color: white;
+  border: 3px solid white !important;
+  /* border-radius: 25px; */
+  padding: 5px 10px 5px 10px;
+  text-align: right;
+  border: none;
+  /* padding: 5px; */
+  left: 150px;
+}
+.leadForm{
+   
+      width: 750px;
+  height: 1300px !important;
+ margin-top: 50px !important;
+  padding: 10px;
+  padding-top: 40px;
+
+  display: block;
+  margin: 150px auto; /* <-- centers horizontally */
+
+  background-color: rgba(250, 242, 206, 0.452) !important;
+  text-align: center;
+  /* box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08); */
+}
+.enterprises-name{
+    color: red;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+    /* font-family: "Science Gothic", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "wdth" 100,
+    "CTRS" 0; */
+}
+.bussiness-label{
+    position: relative;
+    right: 55px;
+    font-size: 20px;
+    font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+.buss-drop{
+    position: relative;
+    margin-top: 40px;
+    right: -1px;
+    background-color: white;
+    width: 400px !important;
+    border: none;
+    /* border-color: white; */
+    height: 40px;
+}
+/* 
+.single-bu{
+   position: relative;
+    margin-top: 40px;
+  display:block;
+  width:400px;
+
+} */
+
+
+.leadsoure-label{
+   position: relative;
+    right: 69px;
+    font-size: 20px;
+    font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+.leadsource-input{
+   position: relative;
+    margin-top: 40px;
+    right: -18px;
+    
+    width: 400px;
+    border-color: transparent;
+    height: 40px;
+}
+
+.leadfor-label{
+position: relative;
+    right: 83px;
+    font-size: 20px;
+    font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.leadfor-input{
+   position: relative;
+    margin-top: 40px;
+    right: -37px;
+    width: 400px;
+    border-color: transparent;
+    height: 40px;
+      background-color: white;
+}
+
+/* .group-label{
+  position: relative;
+  left: -58px;
+  font-size: 14px;
+  margin-top: 50px !important;
+  font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.group-input{
+  position: relative;
+    margin-top:10px  !important;
+    left: 5px;
+    width: 130px ;
+    font-size: 15px;
+    /* width: 180px; */
+    /* border-color: transparent; */
+    /* height: 30px; */
+/* } */
+
+/* .type-label{
+  position: relative;
+  left: 26px;
+    font-size: 15px;
+    /* margin-top: 50px !important; */
+      /* top: -35px !important; */
+    /* font-family: "Roboto Slab", serif; */
+  /* font-optical-sizing: auto; */
+  /* font-weight: <weight>; */
+  /* font-style: normal; */
+/* } */ */
+
+/* .type-input{
+ position: relative;
+    top: -147px;
+    left: 155px;
+    
+    width: 130px;
+    border-color: transparent;
+    height: 30px;
+} */
+
+/* .sku-label{
+  position: relative;
+  margin-top: -200px !important;
+    left: 205px;
+    font-size: 17px;
+ font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+} */
+
+/* .sku-input{
+  position: relative;
+    margin-top: 30px;
+    left: 100px;
+    
+    width: 180px;
+    border-color: transparent;
+    height: 40px;
+} */
+ 
+
+
+.lead-for-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.product-form {
+  display: flex;
+  gap: 15px;
+}
+
+.group-input,
+.type-input,
+.sku-input {
+  position: relative;
+  left: 243px;
+  width: 123px;
+  height: 32px;
+  top: 5px;
+  font-size: 14px;
+    background-color: white;
+    border: transparent;
+}
+.group-label,
+.type-label,
+.sku-label{
+  position: relative;
+  left: 227px;
+  width: 123px;
+  height: 32px;
+  top: 10px; 
+  font-size: 15px;
+}
+
+
+.popDiv{
+    width: 200px;
+    height: 200px;
+    position: relative;
+    margin: auto;
+    top: 200px;
+}
+.popup-content {
+  background: #ffffff;
+  border-radius: 4px;
+  padding: 10px;
+  position: relative;
+  margin: auto;
+  width: 500px;
+  height:150px;
+  text-align: center;
+  margin-top: 30px;;
+}
+
+.popup-overlay {
+  /* background: rgba(247, 32, 32, 0.5); */
+}
+#search{
+  position: relative;
+  margin-top: 60px;
+  height: 40px;
+  background-color: rgb(255, 136, 0);
+  width: 270px;
+  border-color: transparent;
+  font-size: 20px;
+  font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.search-input{
+  /* border: 2px solid red; */
+  /* position: relative; */
+  margin-top: 10px;
+  
+  /* margin-left: 30px; */
+
+ 
+}
+#search-cnt{
+  background-color: yellow;
+  width: 100px;
+  border-color: transparent;
+  margin-left: 50px;
+}
+
+#close{
+  color: black;
+  margin-top: -20px !important;
+}
+
+.cntName-label{
+  position: relative;
+ top: 30px !important;
+    left: 20px;
+    font-size: 17px;
+ font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.cntName-input{
+ position: relative;
+   top: 30px !important;
+    left: 50px;
+    background-color: rgba(248, 236, 188, 0.547);
+    /* border: 2px solid blue; */
+    width: 250px;
+    border-color: transparent;
+    height: 37px;
+}
+
+.cntEmail-label{
+  position: relative;
+ top: 43px !important;
+    left: 20px;
+    font-size: 17px;
+ font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.cntEmail-input{
+  position: relative;
+  top: 45px !important;
+  left: 51px;
+    background-color: rgba(242, 232, 193, 0.547);
+  width: 250px;
+  border-color: transparent;
+  height: 37px;
+}
+
+
+.cntPhone-label{
+   position: relative;
+ top: 60px !important;
+    left: 20px;
+    font-size: 17px;
+ font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+
+.cntPhone-input{
+  position: relative;
+  top: 60px !important;
+  left: 49px;
+    background-color: rgba(242, 232, 193, 0.547);
+  width: 250px;
+  border-color: transparent;
+  height: 37px;
+}
+#createLead{
+ background-color: yellow;
+  width: 250px;
+  margin-top: 130px;
+  border-color: transparent;
+  margin-left: 0px;
+  height: 40px;
+  font-weight: bold;
+}
+
+.contactDetails-div{
+  position: relative;
+  top: 230px;
+  border: 2px solid rgb(239, 239, 239);
+  background-color: white;
+  height: 220px;
+  width: 500px;
+  border-radius: 10px;
+  margin: auto;
+}
+
+.territorySelectDiv{
+  position: relative;
+  top: 300px;
+  /* background-color: white; */
+}
+
+.territorySelect{
+  background-color: white;
+  height: 35px;
+  border: transparent;
+}
+#selectTerritory{
+  position: relative;
+  left: 10px;
+  font-weight: bold;
+  padding: 2px;
+background-color: yellow;
+padding-left: 5px;
+padding-right: 5px;
+ border: transparent;
+height: 35px;
+width: 140px;
+
+}
+
+.employeeSelectDiv{
+  position: relative;
+  top: 350px;
+}
+
+.employeeSelect{
+   background-color: white;
+  height: 35px;
+  border: transparent;
+  width: 210px;
+}
+
+#assignEmployee{
+   position: relative;
+  left: 10px;
+  font-weight: bold;
+  padding: 2px;
+background-color: yellow;
+padding-left: 5px;
+padding-right: 5px;
+ border: transparent;
+height: 35px;
+width: 140px;
+}
+
+.search-results {
+  border: 1px solid #ccc;
+  max-height: 150px;
+  margin-top: 60px;
+  overflow-y: auto;
+  background: white;
+}
+
+.search-item {
+  padding: 8px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.search-item:hover {
+  background: #eee;
+}
+
+.dropdown1{
+  z-index: 1000;
+  margin-top: 300px;
+}
+
+
+.Terrirory-name-dropdown{
+        position: relative;
+        width: 200px;
+        border-radius: 5px;
+        border-color: transparent;
+        border: 1px solid rgb(212, 206, 206);
+        background: white;
+        z-index: 1000;
+         margin-left: 195px !important;
+         margin: auto;
+         padding: 5px;
+         padding-left: 15px;
+        margin-top: 320px;
+        
+}
+
+.Territory-name-dropdown-value{
+margin-top: 5px;
+padding: 7px;
+border-radius: 5px;
+ margin: auto;
+}
+
+.Territory-name-dropdown-value:hover{
+background-color: rgb(160, 160, 171);
+}
+
+
+
+.Employee-name-dropdown{
+        position: relative;
+        width: 200px;
+        border-radius: 5px;
+        border-color: transparent;
+        border: 1px solid rgb(212, 206, 206);
+        background: white;
+        z-index: 1000;
+         margin-left: 195px !important;
+         margin: auto;
+         padding: 5px;
+         padding-left: 15px;
+        margin-top: 370px;
+        
+}
+
+.Employee-name-dropdown-value{
+margin-top: 5px;
+padding: 7px;
+border-radius: 5px;
+ margin: auto;
+}
+
+.Employee-name-dropdown-value:hover{
+background-color: rgb(160, 160, 171);
+}

@@ -1,0 +1,120 @@
+.dashboard-page{
+  min-height: 100vh;
+  background-color: #3159aa;   /* soft professional gray */
+} 
+
+.dashboard-content {
+    position: relative;
+  margin-left: 220px;        /* width of sidebar */
+  margin-top: 60px;         /* height of header */
+  min-height: calc(100vh - 60px);
+  /* background-color: #e3e4eaf9; */
+   background: linear-gradient(
+    120deg,
+   rgba(243, 246, 248, 0.658),
+      rgba(243, 246, 248, 0.658)
+  );
+  padding: 20px;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+
+  height: 70px; /* reduce height */
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 20px;
+  z-index: 1100;
+}
+
+/* LEFT SECTION */
+.head {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+
+  flex-wrap: wrap; /* ✅ prevents overlap */
+}
+
+/* SOFTWARE NAME */
+.software-name {
+  font-size: 20px;
+  font-weight: 600;
+  color: #eb4325;
+   
+   font-family: "Poppins", sans-serif;
+  font-weight: 00;
+  font-style: normal;
+}
+
+/* ENTERPRISE NAME */
+.e-name {
+  position: relative;
+  font-size: 20px;
+  font-weight: 600;
+  margin-left: 250px;
+  background: linear-gradient(to right, #2563eb, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  white-space: nowrap; /* optional */
+   
+   font-family: "Poppins", sans-serif;
+  font-weight: 00;
+  font-style: normal;
+}
+
+/* BU NAME */
+.bu-name {
+  font-size: 20px;
+  font-weight: 500;
+  color: #030405;
+   
+   font-family: "Poppins", sans-serif;
+  font-weight: 00;
+  font-style: normal;
+}
+
+/* USER ICON */
+.user-menu {
+  position: static; /* ❌ remove fixed */
+  display: flex;
+  align-items: center;
+}
+
+
+.dropdown {
+  position: absolute;
+  top: 120px;
+  right: 10px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  z-index: 100;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.dropdown p {
+  padding: 8px;
+  cursor: pointer;
+}
+
+.dropdown p:hover {
+  background-color: rgba(177, 186, 197, 0.438);
+  border-radius: 5px;
+  color: white;
+}
+
+.slash{
+  font-size: 20px;
+  margin-top: -5px;
+}
