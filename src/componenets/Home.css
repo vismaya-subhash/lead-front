@@ -1,0 +1,16 @@
+.menu{
+    position: relative;
+    
+    margin: 190px auto;
+    text-align: center;
+}
+
+#id{
+    width: 200px;
+    height: 50px;
+    font-weight: bold;
+    font-size: 18px;
+    color: rgb(16, 171, 233);
+    background-color: yellow;
+    border: none;
+}

@@ -1,0 +1,134 @@
+.dashboard-page{
+  min-height: 100vh;
+  background-color: #3159aa;   /* soft professional gray */
+} 
+
+.dashboard-content {
+    position: relative;
+  margin-left: 220px;        /* width of sidebar */
+  margin-top: 60px;         /* height of header */
+  min-height: calc(100vh - 60px);
+  background-color: #e3e4eaf9;
+  padding: 20px;
+}
+
+header {
+    position: fixed;
+    top: 0;
+
+    left: 0;
+    right: 0;
+    height: 90px;
+    background-color: #fcfcfc;
+    z-index: 1100;
+    border: 2px solid rgba(0, 34, 255, 0.101);
+}
+
+.head{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;   /* horizontal */
+    align-items: center; 
+}
+
+.e-name{
+    /* margin-left: 550px; */
+    /* border: 2px solid red; */
+    font-weight: 700;
+    font-size: 43px;
+    margin: auto;
+    margin-left: 90px;
+    margin-top: 10px;
+   text-align: center;
+    /* Double-color text */
+  background: linear-gradient(to Right, rgb(44, 72, 233) , rgb(134, 246, 212) );
+  -webkit-background-clip: text;  /* for Chrome/Safari */
+  -webkit-text-fill-color: transparent;
+  background-clip: text;          /* for Firefox */
+  color: transparent;
+
+    width: 850px;
+    font-weight: bold;
+    background-color: none;
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 1000;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+
+
+}
+
+.bu-name{
+  
+
+    /* margin-left: 550px; */
+    /* border: 2px solid red; */
+    font-weight: 700;
+    font-size: 43px;
+    margin: auto;
+    margin-top: 10px;
+   /* text-align: center; */
+    /* Double-color text */
+  background: linear-gradient(to Right, rgb(44, 233, 63) , rgb(134, 246, 212) );
+  -webkit-background-clip: text;  /* for Chrome/Safari */
+  -webkit-text-fill-color: transparent;
+  background-clip: text;          /* for Firefox */
+  color: transparent;
+
+    width: 850px;
+    font-weight: bold;
+    background-color: none;
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 1000;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+
+
+
+}
+.software-name{
+    width: 100px;
+    font-size: 20px;
+    /* border: 2px solid; */
+    color: red;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    /* top: 20px; */
+  
+}
+
+.user-menu{
+  position: fixed;
+  top: 30px;
+  left: 95%;
+  z-index: 1000;
+}
+
+
+.dropdown {
+  position: absolute;
+  top: 120px;
+  right: 10px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  z-index: 100;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.dropdown p {
+  padding: 8px;
+  cursor: pointer;
+}
+
+.dropdown p:hover {
+  background-color: rgba(177, 186, 197, 0.438);
+  border-radius: 5px;
+  color: white;
+}

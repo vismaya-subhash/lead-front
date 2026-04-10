@@ -1,0 +1,44 @@
+
+.input-address-employee{
+    height: 49px;
+    width: 330px;
+    /* margin-top: 10px; */
+    background-color: transparent;
+    margin-left: 10px;
+     border: none;          /* Remove all borders */
+    border-bottom: 2px solid #12dfb3; /* Add only bottom border, change color as needed */
+    outline: none;         /* Remove focus outline if needed */
+    padding: 2px 0;  
+}
+
+.names-address-employee{
+    display: block ;
+     width: 150px;
+    /* margin: auto; */
+    text-align: left;
+    margin-left: 68px !important;
+    margin-right: 30px;
+    margin-top: 22px;
+    font-weight: bold;
+}
+#empId{
+        width: 200px;
+        position: absolute;
+    /* position: fixed;        */
+              
+    left: 100px;            
+    z-index: 1000; 
+    border: none;
+    height: 40px;
+    font-weight: bold;
+    background-color: yellow;
+}
+#addressId1Employee{
+       /* position: fixed;  */
+    width: 200px;
+       margin-left: 300px;
+          height: 40px;
+    font-weight: bold;
+    background-color: yellow;
+    border: none;
+}

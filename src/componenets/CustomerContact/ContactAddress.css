@@ -1,0 +1,58 @@
+
+#CustomerContactBtn{
+        width: 200px;
+        position: absolute;
+    /* position: fixed;        */
+              
+    left: 100px;            
+    z-index: 1000; 
+    border: none;
+    height: 40px;
+    font-weight: bold;
+    background-color: yellow;
+}
+#addressContactBtn{
+       /* position: fixed;  */
+    width: 200px;
+       margin-left: 300px;
+          height: 40px;
+    font-weight: bold;
+    background-color: yellow;
+    border: none;
+}
+.paneladdress{
+    width: 700px;
+    height: 50px;
+}
+.address{
+    margin: auto;
+      font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+
+.input-address-contact{
+    height: 49px;
+    width: 330px;
+    /* margin-top: 10px; */
+    background-color: transparent;
+    margin-left: 10px;
+     border: none;          /* Remove all borders */
+    border-bottom: 2px solid #12dfb3; /* Add only bottom border, change color as needed */
+    outline: none;         /* Remove focus outline if needed */
+    padding: 2px 0;  
+}
+
+.names-address-contact{
+    display: block ;
+     width: 150px;
+    /* margin: auto; */
+    text-align: left;
+    margin-left: 80px !important;
+    margin-right: 30px;
+    margin-top: 22px;
+}

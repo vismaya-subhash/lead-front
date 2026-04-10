@@ -1,0 +1,192 @@
+
+.employee-drop{
+    position: relative;
+    width: 270px !important;
+    height: 40px;
+    left: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: none;
+    color: rgb(3, 8, 1);
+    font-weight: bold;
+    background-color: transparent;
+    font-size: 23px;
+    /* border: 2px solid black; */
+    /* background-color: white; */
+}
+
+.reviewDivPerson{
+     display: flex;
+     
+    justify-content: center;
+    align-items: stretch;   /* SAME HEIGHT */
+    margin: 50px auto;   /* 🔥 auto center */
+  max-width: 900px;    /* 🔥 limit width */
+}
+
+.PersonFrom-review{
+    position: relative;
+    padding: 10px;
+    padding-top: 40px;
+    border-radius: 50px 0px 0px 10px !important;
+    width: 50%;
+    height: auto;
+    background-color: rgb(255, 255, 255);
+ min-height: 600px;
+    margin: 0;              /* 🔥 REMOVE */
+    box-shadow: none;       /* handled by wrapper */
+
+    border: 1px solid rgba(57, 57, 59, 0.3);
+    border-right: none;     /* 🔥 JOIN BORDER */
+
+}
+
+.addressPersonReview{
+position: relative;
+ line-height: 2.6;   /* ✅ best readable value */
+    padding: 30px;
+    padding-top: 40px;
+    padding-bottom: 20px;
+    width: 50%;
+    gap: 30px;
+    color: white !;
+    height: auto;
+    background-color: rgb(13, 58, 66);
+    border-radius: 0px 0px 50px 0px !important;
+    margin: 0px;              /* 🔥 REMOVE */
+    box-shadow: none;
+ min-height: 600px;
+ max-width: 720px;
+    border: 1px solid rgba(57, 57, 59, 0.3);
+    overflow: hidden;
+}
+
+.person-name{
+    display: block ;
+     width: 150px;
+    /* margin: auto; */
+    text-align: left;
+    margin-left: 35px;
+    margin-right: 30px;
+    margin-top: 22px;
+}
+.person-input-edit{
+    height: 29px;
+    width: 330px;
+    margin-top: 10px;
+    background-color: transparent;
+    margin-left: 34px;
+     border: none;          /* Remove all borders */
+    border-bottom: 2px solid #12dfb3; /* Add only bottom border, change color as needed */
+    outline: none;         /* Remove focus outline if needed */
+    padding: 2px 0;   
+}
+.input-address{
+    height: 29px;
+    width: 330px;
+    /* margin-top: 10px; */
+    background-color: transparent;
+    margin-left: 24px;
+     border: none;          /* Remove all borders */
+    border-bottom: 2px solid #12dfb3; /* Add only bottom border, change color as needed */
+    outline: none;         /* Remove focus outline if needed */
+    padding: 2px 0;  
+}
+
+.names-bussiness{
+    display: block ;
+     width: 150px;
+    /* margin: auto; */
+    text-align: left;
+    margin-left: 20px !important;
+    margin-right: 30px;
+    /* margin-top: 22px; */
+}
+
+
+
+#updatePerson{
+    /* position: relative; */
+    width: 200px;
+    height: 40px;
+    /* left: 200px !important; */
+     margin: 44px 50px auto !important; 
+     z-index: 1000;
+     overflow: visible;
+     display: block;
+    margin-top: 40px;
+    background-color: rgba(10, 47, 75, 0.942);
+    color: rgb(253, 253, 253);
+    font-size: 18px;
+    border: none;
+}
+
+.label-selectEmployee{
+    position: relative;
+    /* color: red !important; */
+    font-style: italic;
+    font-weight: bold;
+    font-size: 30px;
+    top: 0px;
+    margin-left: 330px;
+    /* left: 300px; */
+}
+
+.label-selectEmployee1{
+    position: relative;
+    /* color: red !important; */
+    font-style: italic;
+    /* font-weight: bold; */
+    font-size: 17px;
+    top: 20px;
+    margin-left: 330px;
+    /* left: 300px; */
+}
+
+.employeesearch{
+    position: relative;
+    
+    font-style: italic;
+    width: 280px;
+    
+    top: 30px;
+    margin-left: 330px;
+}
+.name-dropdown{
+    position: relative;
+        width: 280px;
+        border-radius: 5px;
+        border-color: transparent;
+        border: 1px solid rgb(212, 206, 206);
+        background: white;
+        z-index: 1000;
+         margin-left: 330px;
+         padding: 5px;
+         padding-left: 15px;
+        margin-top: 50px;
+        
+}
+
+.name-dropdown-value{
+margin-top: 5px;
+padding: 7px;
+border-radius: 5px;
+}
+
+.name-dropdown-value:hover{
+background-color: rgb(160, 160, 171);
+}
+.name-dropdown:hover{
+
+
+
+}
+.no-of-employee{
+    position: relative;
+    color: red !important;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 30px;
+    top: 20px;
+    margin-left: 330px;
+}

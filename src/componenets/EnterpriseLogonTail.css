@@ -1,0 +1,129 @@
+.bussinessTail {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  padding: 40px 20px;
+}
+
+#add-bu{
+  margin-right: 30px;
+  margin-top: -100px;
+  height: 50px;
+  width: 200px;
+  font-size: 17px;
+  font-weight: bolder;
+  background-color: rgb(65, 65, 154);
+  border: none;
+  color: white;
+ float: right;
+}
+
+/* Headings */
+.bussinessTail h1 {
+  text-align: center;
+  font-size: 32px;
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.bussinessTail h2 {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+/* Card styling */
+.bu-card {
+  border: none;
+  border-radius: 18px;
+  padding: 20px 10px;
+  background: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.bu-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Icon circle */
+.icon-wrapper {
+  width: 70px;
+  height: 70px;
+  background: #eef2ff;
+  color: #4f46e5;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+}
+
+/* Title */
+.bu-card .card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+/* Description */
+.bu-card .card-text {
+  font-size: 14px;
+  color: #64748b;
+  min-height: 40px;
+}
+
+
+.g-4{
+  position: relative;
+  /* border: 2PX SOLID blue; */
+  text-align: left;
+  margin-left: -170px;
+  gap: 90px;
+  /* gap: --150px; */
+}
+/* Button */
+.bu-select {
+  margin-top: 10px;
+  border-radius: 10px;
+  padding: 6px 15px;
+  width: 130px;
+  font-weight: bolder;
+  font-size: 20px;
+}
+
+/* Optional: make cards equal height */
+.bu-card {
+  /* height: 100%; */
+  display: flex;
+  flex-direction: column;
+  /* justify-content: space-between; */
+}
+
+.employee-card{
+      border: none;
+  border-radius: 18px;
+  padding: 20px 10px;
+  background: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  height: 280px;
+  margin-top: -25px;
+}
+
+.employee-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.bu-card {
+  width: 100%;
+  /* margin-left: -100PX; */
+  /* height: 100%;   ⭐ IMPORTANT */
+}
+
+.mb-3{
+  margin-top: 50px;
+  height: 150px !important;
+}

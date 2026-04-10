@@ -1,0 +1,90 @@
+.login-form{
+
+/* border: 2px solid rgb(206, 204, 204) !important; */
+margin: auto;
+margin-top: 100px;
+width: 450px;
+
+/* box-shadow: 0 0 4px 2px rgba(114, 114, 114, 0.432); */
+padding: 20px;
+height: auto;
+margin-top: 140px!;
+background-color: rgba(233, 237, 240, 0.486);
+/* border-radius: 25px; */
+}
+
+.form-input{
+    margin: auto;
+    margin-left: 30px;
+    padding: 3px;
+    border-color: transparent;
+    margin-top: 70px;
+/* border: 2px solid rgb(170, 168, 23) !important; */
+    text-align: left;
+    background-color: rgb(255, 255, 255);
+
+    padding-right: 40px;
+  
+    width: 310px;
+    font-size: 15px;
+    /* border-radius: 10px; */
+    height: 40px;
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+
+    /* margin: auto ; */
+    /* display: inline; */
+}
+
+#passwordShown{
+  position: absolute;
+      right: 42%;
+      top: 44%;
+      transform: translateY(-50%);
+      border: none;
+      background: none;
+      cursor: pointer;
+      font-size: 16px;
+}
+
+#login-id{
+    color: white;
+    background-color: rgba(14, 86, 153, 0.829);
+    margin-left: 30px;
+    margin-top: 40px;
+    height: 40px;
+    font-size: 19px;
+    font-weight: bold;
+    border-color: transparent;
+    /* border-radius: 20px; */
+    width: 310px !important;
+    margin-bottom: 30px;
+    /* height: 70px; */
+}
+.login-label{
+  position: absolute;
+  color: rgb(6, 6, 8);
+  margin-top: 43px;
+  font-size: 19px;
+  margin-left: 30px;
+
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.loginDiv{
+  /* background-color: aqua;
+  min-height: 100vh;
+  background-color: rgb(213, 218, 218); */
+  /* display: flex;
+  justify-content: center;
+  align-items: center; */
+}

@@ -1,0 +1,144 @@
+
+
+
+
+.lead-sidebar-fixed {
+  position: fixed;
+  /* background-color: rgba(57, 57, 59, 0.925); */
+   background-color: rgb(255, 255, 255);
+
+
+  top: 40 !important;
+  left: 0;
+  margin-top: -40px;
+  padding-top: 60px;
+  width: 235px;
+  height: 110vh;
+  /* background-color: #f4f4f4; */
+  padding-top: 40px;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+  overflow-y: auto;
+  overflow-x: auto;
+  z-index: 1000;
+
+}
+
+.teri-submenu {
+  margin-top: 10px;
+}
+
+.lead-sidebar-fixed label {
+  display: block;
+  /* margin-bottom: 8px; */
+  /* border: 2px solid; */
+  cursor: pointer;
+  margin-left: 10px;
+  width: 210px;
+   color: rgb(26, 22, 22);
+  /* color: #333; */
+}
+
+.lead-sidebar-fixed label:hover {
+  /* color: #e01616; */
+  /* background-color: rgb(51, 50, 50); */
+   background-color: rgb(81, 6, 55);
+   border-radius: 5px;
+  color: white;
+   width: 210px;
+   transition:  1s;
+}
+
+
+.lead-sidenav-label{
+  font-size: 18px;
+  font-weight: bold;
+  display: block;
+  width: 215px;
+  margin-top: 40px;
+  /* height: 40px; */
+   font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  /* border: 2px solid white; */
+  padding: 6px;
+  padding-left: 20px;
+}
+
+
+.lead-sidenav-label-admin{
+  padding-left: 20px;
+
+  /* padding-top: 5px; */
+  /* border: 2px solid red; */
+  text-align: center;
+  width: 180px;
+  text-align: left;
+  height: 30px;
+  /* padding: 5px; */
+  padding-bottom: 0px;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+
+
+.lead-sidenav-labela{
+   /* padding: 4px; */
+  padding-left: 20px;
+
+  /* padding-top: 5px; */
+  /* border: 2px solid red; */
+  text-align: center;
+  width: 180px;
+  text-align: left;
+  height: 30px;
+  /* padding: 5px; */
+  padding-bottom: 0px;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+
+.lead-sidenav-labela:hover {
+  /* color: #e01616; */
+  /* background-color: rgb(51, 50, 50); */
+   background-color: rgb(212, 196, 14) !important;
+   border-radius: 2px;
+  color: white;
+  width: 180px;
+  /* margin-top: 5px; */
+   transition:  1s;
+}
+
+
+
+.lead-menu{
+
+}
+
+
+/* Hide scrollbar for Chrome, Edge, Safari */
+.dashboard-content::-webkit-scrollbar,
+ .lead-sidebar-fixed::-webkit-scrollbar {
+    display: none;
+}  
+
+/* Hide scrollbar for Firefox */
+ .dashboard-content,
+.lead-sidebar-fixed {
+    -ms-overflow-style: none;  /* IE & Edge */
+    scrollbar-width: none;   /*  Firefox */
+ }  
+

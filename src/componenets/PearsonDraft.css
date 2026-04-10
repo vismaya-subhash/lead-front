@@ -1,0 +1,156 @@
+.PersonalForm{
+/* border: 2px solid black !important; */
+padding: 30px;
+margin:  auto !important;
+/* font-weight: bold; */
+text-align: center;
+width: 550px !important;
+height: auto;
+margin-top: 30px !important;
+margin-left: 90px;
+
+box-shadow: 1px 0px 3px 0px  rgba(57, 57, 59, 0.925);
+/* background-color: rgba(220, 236, 236, 0.438); */
+/* border-radius: 15px; */
+   
+
+}
+
+
+.input-employee{
+    height: 29px;
+    width: 350px;
+    margin-top: 30px;
+    background-color: transparent;
+    margin-left: -24px;
+    border: none;          /* Remove all borders */
+    border-bottom: 2px solid #12dfb3; /* Add only bottom border, change color as needed */
+    outline: none;         /* Remove focus outline if needed */
+    padding: 2px 0;   
+
+}
+
+
+
+.input-bussiness{
+    
+}
+
+#saveEmployee-draft{
+        /* background-color: rgba(7, 8, 8, 0.849); */
+width: 35%;
+
+
+height: 38px;
+border: 1px solid white;
+font-size: 17px;
+margin-left: -20px;
+/* margin-right: 50px; */
+margin-top: 30px !important;
+background-color: rgb(14, 143, 96);
+color: white;
+
+/* Double-color text */
+    /* background: linear-gradient(to right, rgb(44, 72, 233), rgb(19, 214, 156)) !important; */
+   
+
+    /* -webkit-text-fill-color: transparent; */
+    
+    cursor: pointer; /* optional for button hover */
+
+     font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+#reviewPerson-draft{
+     background-color:rgb(252, 248, 51);
+width: 35%;
+color: black;
+border: none;
+/* color: rgb(14, 1, 1); */
+height: 34px;
+/* border: 1px solid rgb(15, 13, 13); */
+font-size: 13px;
+margin-left: 20px;
+/* margin-right: 50px; */
+margin-top: 20px !important;
+font-weight: bold;
+}
+
+#assignPerson{
+     background-color:rgb(31, 238, 12);
+width: 107px;
+color: black;
+border: none;
+/* color: rgb(14, 1, 1); */
+height: 34px;
+/* border: 1px solid rgb(15, 13, 13); */
+font-size: 13px;
+margin-left: 13px;
+/* margin-right: 50px; */
+margin-top: 20px !important;
+font-weight: bold;
+}
+
+#assignTerritory{
+     background-color:rgb(238, 12, 12);
+width: 107px;
+color: black;
+border: none;
+/* color: rgb(14, 1, 1); */
+height: 34px;
+/* border: 1px solid rgb(15, 13, 13); */
+font-size: 13px;
+margin-left: 13px;
+/* margin-right: 50px; */
+margin-top: 20px !important;
+font-weight: bold;
+}
+
+
+#assignRole{
+     background-color:rgb(12, 215, 238);
+width: 107px;
+color: black;
+border: none;
+/* color: rgb(14, 1, 1); */
+height: 34px;
+/* border: 1px solid rgb(15, 13, 13); */
+font-size: 13px;
+margin-left: 13px;
+/* margin-right: 50px; */
+margin-top: 20px !important;
+font-weight: bold;
+}
+
+
+
+ #employeeId,#addresIdOfEmployee{
+    position: relative;
+background-color: transparent;
+background-color: rgb(253, 255, 253);
+width: 230px;
+height: 30px;
+color:  rgb(48, 158, 173);
+left: -58px;
+border: 2px solid rgb(48, 158, 173);
+font-size: 16px;
+
+border-radius: 2px;
+margin-right: 50px;
+
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin-top: 15px;
+  margin-bottom: -28px;
+  /* border: 2px solid red; */
+  text-align: left;
+  margin-left: 70px;
+}

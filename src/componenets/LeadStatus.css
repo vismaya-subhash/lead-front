@@ -1,0 +1,237 @@
+
+
+ /* .lead-table{
+  margin-top: 50px;
+  border-collapse: collapse;
+  width: 60%;
+  margin: auto;
+ } */
+
+ th, td {
+  /* border: 2px solid #523a3a; Sets the border style, width, and color for cells */
+  /* padding: 8px; Adds space between content and border */
+  /* text-align: left; Aligns text to the left */
+}
+
+.lead_stage_tabletr:nth-child(even) {
+  background-color: #f8f8f8; /* Optional: Adds zebra-striping to rows */
+}
+
+
+
+.lead_stage_table th,
+.lead_stage_table td {
+  border: 2px solid #5b5454;   /* cell borders */
+}
+
+.lead_stage_table {
+    /* position: relative; */
+    /* left: 100px; */
+    /* margin-left: 200px; */
+  border-collapse: collapse;
+  background-color: #fff;
+  font-size: 13px;
+ 
+  width: 400px;   
+  height: 480px;  
+  table-layout: auto;
+  margin: 120px 0 500px 350px; /* ✅ moves table RIGHT */
+}
+
+
+
+.lead_stage_table th,
+.lead_stage_table td {
+  padding: 6px 10px;
+  /* white-space: nowrap;       prevent wrapping */
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  /* width: 200px; */
+  /* table-layout: fixed; */
+
+}
+
+.lead_stage_table th{
+    background-color: #b4b5b136;
+    /* width: 100px; */
+    font-size: 17px;
+}
+
+.lead_stage_table td.Description {
+  background-color: #b4b5b136;
+  color: #021926;
+  font-size: 16px;
+
+}
+
+.lead_stage_table input{
+    margin: auto;
+    border: none;
+    background: none;
+    width: 100%;
+  box-sizing: border-box;
+   
+}
+.addPopup {
+    position: fixed;          /* relative to viewport */
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    border: 2px solid rgba(0, 0, 0, 0.141);
+    width: 450px;
+    height: 300px;
+    background-color: rgb(255, 255, 255);
+
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */
+}
+
+#lead-edit{
+    /* text-align: center; */
+    /* background-color: rgba(24, 73, 116, 0.844); */
+    color: rgb(254, 254, 254);
+    width: 40px;
+    font-size: 20px;
+    border-color: transparent;
+
+    height: 35px;
+}
+
+#lead-delete{
+    background-color: transparent;
+    font-size: 20px;
+    width: 50px;
+    border: none;
+}
+
+#lead-up,#lead-down{
+    background-color: transparent;
+    border: none;
+    margin: auto;
+    font-size: 20px;
+     text-align: center;        /* horizontal center */
+  vertical-align: middle;  
+}
+
+#lead-add{
+    width: 100px;
+    background-color:  rgba(24, 73, 116, 0.844);
+    color: white;
+    height: 40px;
+    font-size: 20px;
+    border: none;
+}
+
+#lead-close{
+    position: absolute;
+    left: 90%;
+    background-color: transparent;
+    border: none;
+    top: 5%;
+}
+
+.lead-add-label{
+    position: absolute;
+    top: 60px;
+    font-size: 23px;
+    gap:20px;
+    font-family:'Times New Roman', Times, serif;
+    padding: 10px;
+}
+
+.lead-add-input{
+    position: absolute;
+    left: 150px;
+    top: 70px;
+    height: 40px;
+    width: 260px;
+    /* font-size: 10px; */
+    gap:20px;
+    font-family:'Times New Roman', Times, serif;
+    padding: 10px;
+}
+
+#lead-stage-add{
+    position: absolute;
+    top: 210px;
+    left: 150px;
+    height: 35px;
+    color: white;
+    width: 150px;
+    font-weight: bold;
+    background-color: rgb(69, 222, 52);
+    border: none;
+}
+
+.enterprise-label-lead{
+    position: relative;
+    top: 80px;
+    left: 350px;
+    font-size: 22px;
+    font-weight: bold;
+    /* color: red; */
+}
+
+.enterprise-name-lead{
+    position: relative;
+    top: 80px;
+    left: 360px;
+    font-size: 22px;
+    color: red;
+}
+
+.bussiness-name-lead{
+    position: relative;
+    top: 80px;
+    left: 410px;
+    font-size: 20px;
+    height: 35px;
+    width: 270px;
+    border-radius: 5px;
+    border: 2px solid rgba(0, 0, 0, 0.2);
+    background-color: transparent;
+    color: rgba(10, 41, 37, 0.382);
+   
+
+}
+
+.bussiness-label-lead{
+    position: relative;
+    top: 80px;
+    left: 400px;
+    font-size: 20px;
+    font-weight: bold;
+
+    
+}
+
+
+
+
+.prompt-overlay-ls {
+  position: fixed;
+  top: 0;
+  left: 5%;
+  width: 100%;
+  height: 100%;
+  /* background: rgba(0,0,0,0.4); */
+  display: flex;
+  
+  align-items: center;
+  justify-content: center;
+}
+
+.prompt-box-ls {
+  background: white;
+  padding: 20px 30px;
+  border-radius: 6px;
+  border: 2px solid rgba(0, 0, 0, 0.118);
+  height: 150px;
+  width: 500px;
+  background-color: rgb(242, 248, 247);
+  text-align: center;
+}

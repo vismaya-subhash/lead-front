@@ -1,0 +1,133 @@
+.reviewDiv{
+    display: flex;
+    flex-direction: row;
+    margin-top: 50px;
+    margin-left: 150px;
+    gap: 0px;
+}
+.defineFormReview{
+   padding: 10px;
+padding-top: 40px;
+margin:  auto;
+/* font-weight: bold; */
+text-align: center;
+width: 450px;
+height: 820px !important;
+margin-top: 20px;
+background-color: white;
+/* margin-left: 150px; */
+
+box-shadow: 1px 0px 3px 0px  rgba(57, 57, 59, 0.925);
+ 
+}
+.bussinessUnit-drop{
+    width: 400px;
+    height: 45px;
+    margin-top: 70px;
+    margin-left: auto;
+    margin-right: auto;
+    border: none;
+    display: block;
+}
+.reviewDiv {
+  animation: fadeSlide 0.6s ease forwards;
+}
+
+@keyframes fadeSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(-25px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.name-bussiness-review{
+    display: inline-block ;
+     width: 170px;
+    margin: auto;
+    text-align: left;
+    margin-left: -20px !important;
+    margin-right: 130px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+
+.input-bussiness-review{
+  
+   height: 40px !important;
+    width: 330px;
+    margin-top: 5px !important;
+    background-color: transparent;
+    margin-left: -24px;
+     border: none;          /* Remove all borders */
+    border-bottom: 2px solid #12dfb3 !important; /* Add only bottom border, change color as needed */
+    outline: none;         /* Remove focus outline if needed */
+    padding: 2px 0;   
+
+    /* margin-top: 20px !important; */
+    width: 300px; /* <--- Set a consistent width for all inputs/selects */
+    padding: 10px;
+    /* border: 1px solid #ccc; */
+    border-radius: 4px;
+    box-sizing: border-box; /* Include padding/border in width */
+    font-size: 1em;
+    vertical-align: middle;
+}
+
+.addressFormReview{
+    padding: 20px;
+padding-top: 20px;
+margin:  auto;
+/* font-weight: bold; */
+text-align: center;
+width: 450px;
+height: 820px !important;
+margin-top: 20px;
+
+background-color: white;
+margin-left: 00px;
+
+box-shadow: 1px 0px 3px 0px  rgba(57, 57, 59, 0.925);
+display: flex;          /* NEW */
+    flex-direction: column; /* NEW */
+    gap: 0px;    
+}
+
+
+
+#update-bussinessUnit{
+    width: 200px;
+    height: 40px;
+    margin-top: 70px;
+    background-color: rgb(12, 77, 107);
+    color: white;
+    font-size: 18px;
+    border: none;
+}
+
+.name-bussinessA-review{
+   display: inline-block ;
+     width: 170px;
+    margin: auto;
+    text-align: left;
+    /* margin-left: -20px !important; */
+    margin-right: 217px ;
+    margin-top: 25px;
+    font-weight: bold;
+}
+
+.input-address-bussiness{
+    height: 29px;
+    width: 330px;
+    /* margin-top: 10px; */
+    background-color: transparent;
+    margin-left: 24px;
+     border: none;          /* Remove all borders */
+    border-bottom: 2px solid #12dfb3; /* Add only bottom border, change color as needed */
+    outline: none;         /* Remove focus outline if needed */
+    padding: 2px 0;  
+}

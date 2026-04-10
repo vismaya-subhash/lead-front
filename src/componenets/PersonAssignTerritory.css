@@ -1,0 +1,100 @@
+.employeeDiv{
+    position: relative;
+    left: 0px;
+    text-align: center;
+   
+}
+.labelEmployee{
+    position: relative;
+    font-size: 31px;
+    left: 0px;
+    margin-top: 50px;
+      font-weight: bold;
+         font-family: "Alfa Slab One", serif;
+  /* font-weight: 400; */
+  font-style: normal;
+  background: linear-gradient(90deg, #ff000051, #0000ff3f); /* red to blue */
+  -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.employeeDrop{
+    margin-top: 10px;
+    width: 320px;
+    height: 40px;
+    background-color: white;
+    border: 2px solid black;
+}
+.assignTable{
+    margin-top: 40px !important;
+    height: 450px;
+    width: 700px;
+    margin: auto;
+}
+
+.assignTable th{
+    font-size: 18px;        /* reduce from 30px */
+  padding: 8px 12px;     /* 🔥 controls height */
+  line-height: 1.2;      /* compact text */
+  text-align: center;
+}
+.assignTable td,
+.assignTable th {
+    border: 2px solid rgb(217, 212, 212);
+    /* background-color: rgba(193, 213, 218, 0.425); */
+}
+.td,.th{
+    border-collapse: collapse;
+    height: 20px;
+}
+.label-tabel{
+   
+  width: 160px;            /* REQUIRED */
+  font-size: 17px;
+  text-align: left;
+  padding-left: 20px;
+  vertical-align: middle;
+  /* background-color: rgba(221, 239, 226, 0.464); */
+  
+}
+
+.label-empName {
+    font-weight: bold;
+    height: 50px;
+    font-size: 18px;
+    background-color: rgba(185, 227, 179, 0.705);
+    width: 100px;
+}
+
+.drop-tabel{
+    width: 400px;
+    background-color: rgba(221, 239, 226, 0.464);
+    height: 35px;
+    border-color: transparent;
+}
+
+.territory-item {
+  display: flex;           /* aligns checkbox + text */
+  align-items: center;
+  gap: 8px;                /* space between checkbox and text */
+  margin-bottom: 6px;
+  margin-left: 120px;       /* SAME left alignment */
+  font-size: 15px;
+}
+
+.territory-select-all {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+#assignT{
+    position: relative;
+    margin-top: 10px;
+    width: 170px;
+    height: 35px;
+    font-weight: bold;
+    font-size: 18px;
+    background-color: rgb(74, 201, 52);
+    color: rgb(255, 251, 251);
+    border-color: transparent;
+}

@@ -1,0 +1,52 @@
+.CRregister-form {
+  width: 460px;
+  margin: 50px auto;
+  padding: 40px;
+  border-radius: 10px;
+  background-color: #f6edaf5e;
+}
+
+/* Each field container */
+.CRfield {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+/* Label */
+.CRlabel {
+  font-size: 16px;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+/* Input */
+.CRinput {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+/* Error */
+.error-contact-CR {
+  color: red;
+  /* font-size: 12px; */
+  
+}
+
+/* Button */
+#register {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  margin-top: 20px;
+  margin-left: 0px;
+  cursor: pointer;
+}
